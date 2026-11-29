@@ -1,0 +1,436 @@
+{
+  "week": "2026-W49",
+  "title": "Which board game are you?",
+  "topic": "Which board game are you",
+  "category": "hobbies",
+  "emoji": "🏆",
+  "intro": "Eight questions about lost keys, gardens and very low batteries. Roll the dice and we'll find the classic board game that matches your style.",
+  "start_label": "Roll the dice",
+  "result_label": "Your board game is",
+  "scoring": "winner",
+  "theme": {
+    "bg": "#efe4cc",
+    "fg": "#2a1d12",
+    "card": "#fffaf0",
+    "accent": "#8c2f1e",
+    "accent_fg": "#ffffff"
+  },
+  "outcomes": [
+    {
+      "id": "chess",
+      "name": "Chess",
+      "emoji": "♟️",
+      "color": "#2b2b2b",
+      "tagline": "Three moves ahead and quietly enjoying it.",
+      "description": "You like a plan, a backup plan and a backup for the backup. People trust your judgement because you've usually thought it through before they've finished asking. Underneath the calm expression is someone who genuinely loves a good challenge.",
+      "traits": [
+        "strategic",
+        "focused",
+        "composed"
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "emoji": "⚫",
+      "color": "#334a5e",
+      "tagline": "Patient, perceptive and always seeing the bigger picture.",
+      "description": "Simple on the surface, endlessly deep underneath: that's you. You don't rush, you don't panic, and you notice patterns other people miss. Give you time and space and you'll quietly end up exactly where you meant to be.",
+      "traits": [
+        "patient",
+        "wise",
+        "calm"
+      ]
+    },
+    {
+      "id": "backgammon",
+      "name": "Backgammon",
+      "emoji": "🎲",
+      "color": "#8c2f1e",
+      "tagline": "Part skill, part luck, all nerve.",
+      "description": "You know when to play it safe and when to roll the dice, and you're not afraid of the second one. Life with you is never dull: spontaneous trips, bold calls and a knack for turning a bad start into a great story.",
+      "traits": [
+        "bold",
+        "spontaneous",
+        "charming"
+      ]
+    },
+    {
+      "id": "ludo",
+      "name": "Ludo",
+      "emoji": "🏁",
+      "color": "#1d6a43",
+      "tagline": "Friendly rivalry, big laughs and everyone gets home.",
+      "description": "You're happiest with a full table and everyone talking at once. You're competitive in the friendliest possible way, and you never leave anyone behind. Friends know that a night with you means snacks, stories and a little playful rivalry.",
+      "traits": [
+        "sociable",
+        "loyal",
+        "fun-loving"
+      ]
+    },
+    {
+      "id": "snakes-ladders",
+      "name": "Snakes and Ladders",
+      "emoji": "🐍",
+      "color": "#a3530a",
+      "tagline": "Ups, downs and a laugh at every single one.",
+      "description": "You don't take life too seriously, and that's your superpower. Setbacks roll off you, good luck makes you giddy, and you're the first to cheer for everyone else. People feel lighter just for being around you.",
+      "traits": [
+        "cheerful",
+        "resilient",
+        "easygoing"
+      ]
+    },
+    {
+      "id": "mancala",
+      "name": "Mancala",
+      "emoji": "🌱",
+      "color": "#4b3a9c",
+      "tagline": "Steady hands, a generous heart and small things adding up.",
+      "description": "You're the dependable one who keeps everything moving, one careful handful at a time. You notice the small details others skip, share without being asked, and know that little efforts grow into big results. Down to earth and quietly brilliant.",
+      "traits": [
+        "reliable",
+        "generous",
+        "grounded"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "text": "You find a mysterious key on a park bench. You…",
+      "answers": [
+        {
+          "text": "Work out which lock it fits",
+          "scores": {
+            "chess": 2
+          }
+        },
+        {
+          "text": "Wonder quietly about its story",
+          "scores": {
+            "go": 2
+          }
+        },
+        {
+          "text": "Try it on every door in town",
+          "scores": {
+            "backgammon": 2
+          }
+        },
+        {
+          "text": "Post a photo to the group chat",
+          "scores": {
+            "ludo": 2
+          }
+        },
+        {
+          "text": "Keep it as a lucky charm",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "Hand it in to lost property",
+          "scores": {
+            "mancala": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a stall at a night market.",
+      "answers": [
+        {
+          "text": "A puzzle-box stall",
+          "scores": {
+            "chess": 2
+          }
+        },
+        {
+          "text": "A bonsai stall",
+          "scores": {
+            "go": 2
+          }
+        },
+        {
+          "text": "A fortune-teller's tent",
+          "scores": {
+            "backgammon": 2
+          }
+        },
+        {
+          "text": "A karaoke booth",
+          "scores": {
+            "ludo": 2,
+            "snakes-ladders": 1
+          }
+        },
+        {
+          "text": "A candyfloss stand",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "A honey stall",
+          "scores": {
+            "mancala": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Which animal would you trust with your house keys?",
+      "answers": [
+        {
+          "text": "A crow",
+          "scores": {
+            "chess": 2
+          }
+        },
+        {
+          "text": "An owl",
+          "scores": {
+            "go": 2,
+            "chess": 1
+          }
+        },
+        {
+          "text": "A fox",
+          "scores": {
+            "backgammon": 2
+          }
+        },
+        {
+          "text": "A parrot",
+          "scores": {
+            "ludo": 2
+          }
+        },
+        {
+          "text": "A dog",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "A squirrel",
+          "scores": {
+            "mancala": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a garden.",
+      "answers": [
+        {
+          "text": "A hedge maze",
+          "scores": {
+            "chess": 2
+          }
+        },
+        {
+          "text": "A rock garden",
+          "scores": {
+            "go": 2
+          }
+        },
+        {
+          "text": "An overgrown jungle",
+          "scores": {
+            "backgammon": 2,
+            "snakes-ladders": 1
+          }
+        },
+        {
+          "text": "A roof terrace",
+          "scores": {
+            "ludo": 2
+          }
+        },
+        {
+          "text": "A lawn full of gnomes",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "A vegetable patch",
+          "scores": {
+            "mancala": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Your phone is at 5% and you're out all day. You…",
+      "answers": [
+        {
+          "text": "Plan where to charge it",
+          "scores": {
+            "chess": 2
+          }
+        },
+        {
+          "text": "Save it for emergencies",
+          "scores": {
+            "go": 2
+          }
+        },
+        {
+          "text": "Let it die and see what happens",
+          "scores": {
+            "backgammon": 2
+          }
+        },
+        {
+          "text": "Borrow a charger from a stranger",
+          "scores": {
+            "ludo": 2
+          }
+        },
+        {
+          "text": "Send one last silly selfie",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "Pull out my spare power bank",
+          "scores": {
+            "mancala": 2,
+            "chess": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "Your favourite café is unexpectedly closed. You…",
+      "answers": [
+        {
+          "text": "Head to my second choice",
+          "scores": {
+            "chess": 2
+          }
+        },
+        {
+          "text": "Come back tomorrow",
+          "scores": {
+            "go": 2
+          }
+        },
+        {
+          "text": "Walk into the first place I see",
+          "scores": {
+            "backgammon": 2
+          }
+        },
+        {
+          "text": "Round up friends for a picnic",
+          "scores": {
+            "ludo": 2,
+            "backgammon": 1
+          }
+        },
+        {
+          "text": "Get an ice cream instead",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "Make coffee at home",
+          "scores": {
+            "mancala": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Which chore do you secretly enjoy?",
+      "answers": [
+        {
+          "text": "Planning the weekly shop",
+          "scores": {
+            "chess": 2,
+            "mancala": 1
+          }
+        },
+        {
+          "text": "Watering the plants",
+          "scores": {
+            "go": 2
+          }
+        },
+        {
+          "text": "Clearing the gutters",
+          "scores": {
+            "backgammon": 2
+          }
+        },
+        {
+          "text": "Cooking for a crowd",
+          "scores": {
+            "ludo": 2
+          }
+        },
+        {
+          "text": "Bathing the dog",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "Folding the laundry",
+          "scores": {
+            "mancala": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a birthday plan.",
+      "answers": [
+        {
+          "text": "A murder-mystery dinner",
+          "scores": {
+            "chess": 2
+          }
+        },
+        {
+          "text": "A quiet day by the sea",
+          "scores": {
+            "go": 2,
+            "mancala": 1
+          }
+        },
+        {
+          "text": "A surprise trip",
+          "scores": {
+            "backgammon": 2
+          }
+        },
+        {
+          "text": "A huge house party",
+          "scores": {
+            "ludo": 2,
+            "snakes-ladders": 1
+          }
+        },
+        {
+          "text": "A day at the funfair",
+          "scores": {
+            "snakes-ladders": 2
+          }
+        },
+        {
+          "text": "A pottery class",
+          "scores": {
+            "mancala": 2
+          }
+        }
+      ]
+    }
+  ]
+}

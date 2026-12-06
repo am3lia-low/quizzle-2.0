@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;600&display=swap");
+
+/* A museum of time: parchment walls, gilt picture frames and a timeline of eras along the top */
+:root {
+  --muted: #5e4c3c;
+  --border: #d9c9ac;
+  --radius: 6px;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --gilt: #b08a3e;
+  --enter-distance: 22px;
+  --enter-duration: 380ms;
+}
+
+body.quiz-page {
+  background:
+    repeating-linear-gradient(90deg, rgba(110,63,28,.035) 0 2px, transparent 2px 46px),
+    radial-gradient(ellipse 90% 50% at 50% 0%, #fbf5e8, transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Timeline of eras */
+.screen.intro::before,
+.result-card::before {
+  content: "🏛️ · 🎨 · 🕯️ · 🌸 · 🎷 · 🚀";
+  display: block;
+  text-align: center;
+  font-size: .95rem;
+  letter-spacing: .15em;
+  padding-bottom: .6rem;
+  margin-bottom: .9rem;
+  border-bottom: 1px solid var(--border);
+  opacity: .85;
+}
+
+.quiz-title,
+.question-text,
+.result-name {
+  font-family: var(--font-display);
+}
+.quiz-title { font-size: 2.3rem; line-height: 1.12; }
+.question-text { font-size: 1.5rem; line-height: 1.25; }
+.quiz-week,
+.result-label,
+.question-count {
+  font-variant: small-caps;
+  letter-spacing: .08em;
+}
+
+/* Gilt picture frame */
+.screen.intro,
+.screen.question,
+.result-card {
+  background: var(--card);
+  border: 3px solid var(--gilt);
+  outline: 1px solid var(--gilt);
+  outline-offset: 5px;
+  box-shadow: 0 14px 34px -16px rgba(42,32,24,.45);
+}
+.result-card {
+  border-color: var(--outcome-color, var(--gilt));
+  outline-color: var(--gilt);
+}
+.result-name { font-size: 2.1rem; color: var(--outcome-color); font-style: italic; }
+.result-traits li {
+  border: 1px solid var(--border);
+  background: #f7efdf;
+}
+
+/* Answers as museum labels */
+.answer {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gilt);
+  background: #fffdf7;
+  transition: border-color .2s, background .2s, transform .2s;
+}
+.answer:hover,
+.answer:focus-visible {
+  background: #f8efdc;
+  border-left-color: var(--accent);
+}
+.answer.is-picked {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+  transform: translateX(4px);
+}
+
+.progress { background: var(--border); border-radius: 0; }
+.progress-bar { background: linear-gradient(90deg, var(--gilt), var(--accent)); border-radius: 0; }
+
+.btn.btn-primary {
+  letter-spacing: .04em;
+  box-shadow: 0 3px 0 #4a2a12;
+}
+
+.outcome-mini { border: 1px solid var(--border); }
+.outcome-mini.is-yours { border: 2px solid var(--gilt); background: #f8efdc; }
+
+/* Each era tints the gallery wall */
+body[data-result="classical"] { --bg: #f1ead8; }
+body[data-result="renaissance"] { --bg: #f4e6da; }
+body[data-result="enlightenment"] { --bg: #e9e9ee; }
+body[data-result="belle-epoque"] { --bg: #f4e7ee; }
+body[data-result="roaring-twenties"] { --bg: #e5efea; }
+body[data-result="space-age"] { --bg: #e4ebf3; }
+
+@media (max-width: 420px) {
+  .quiz-title { font-size: 1.9rem; }
+  .question-text { font-size: 1.3rem; }
+  .screen.intro::before, .result-card::before { letter-spacing: .05em; font-size: .85rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .answer, .answer.is-picked { transition: none; transform: none; }
+}

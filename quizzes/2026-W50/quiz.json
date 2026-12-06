@@ -1,0 +1,477 @@
+{
+  "week": "2026-W50",
+  "title": "Which historical period suits you the most?",
+  "topic": "Which historical period suits you the most",
+  "category": "aesthetics",
+  "emoji": "⏳",
+  "intro": "Nine questions about light, travel, parties and what you'd hang on your wall. We'll find the era where you'd feel most at home.",
+  "start_label": "Step into the time machine",
+  "result_label": "You belong in",
+  "scoring": "winner",
+  "theme": {
+    "bg": "#f2ebdd",
+    "fg": "#2a2018",
+    "card": "#fffaf0",
+    "accent": "#6e3f1c",
+    "accent_fg": "#ffffff"
+  },
+  "outcomes": [
+    {
+      "id": "classical",
+      "name": "Classical Antiquity",
+      "emoji": "🏛️",
+      "color": "#7a5a1e",
+      "tagline": "Sunlight, marble and the big questions, asked slowly.",
+      "description": "You'd have thrived in an open-air courtyard where people walked, talked and argued about what a good life looks like. You like simple things done well, long conversations that go somewhere, and a bit of sunshine on your face while you think. Friends come to you when they need perspective.",
+      "traits": [
+        "reflective",
+        "grounded",
+        "philosophical"
+      ],
+      "image": null
+    },
+    {
+      "id": "renaissance",
+      "name": "The Renaissance",
+      "emoji": "🎨",
+      "color": "#9c3a1f",
+      "tagline": "Painter, inventor, engineer, and that's just before lunch.",
+      "description": "Why pick one thing when you could be good at twelve? You're endlessly curious and happiest with your hands busy, sketching, building, fixing or learning something new. Your notebooks are a glorious mess of half-finished brilliant ideas, and you'd fit right into a bustling workshop.",
+      "traits": [
+        "curious",
+        "inventive",
+        "multi-talented"
+      ],
+      "image": null
+    },
+    {
+      "id": "enlightenment",
+      "name": "The Enlightenment",
+      "emoji": "🕯️",
+      "color": "#3f4f7a",
+      "tagline": "Quick wit, long letters and a candle that's burning low.",
+      "description": "You love a good idea and an even better conversation about it. You'd have been at home in a coffeehouse or a salon, trading clever remarks and writing letters that run to six pages. You like to understand how things work, explain them neatly, and make everyone in the room a little sharper.",
+      "traits": [
+        "witty",
+        "rational",
+        "articulate"
+      ],
+      "image": null
+    },
+    {
+      "id": "belle-epoque",
+      "name": "The Belle Époque",
+      "emoji": "🌸",
+      "color": "#8a3b6a",
+      "tagline": "Café terraces, blooming gardens and a lovely sense of possibility.",
+      "description": "You find beauty everywhere: in a curly iron balcony, a perfect pastry, a slow evening stroll. You're romantic, gracious and optimistic, and you know that taking time to enjoy things is not a waste of it. People feel more relaxed and more charming around you.",
+      "traits": [
+        "romantic",
+        "gracious",
+        "optimistic"
+      ],
+      "image": null
+    },
+    {
+      "id": "roaring-twenties",
+      "name": "The Roaring Twenties",
+      "emoji": "🎷",
+      "color": "#1f6b5c",
+      "tagline": "Jazz on, shoes off, the night is young.",
+      "description": "You bring the energy. You're bold, sociable and always up for an adventure, especially one with music. You love a dress-up, a dance floor and a crowd of interesting people, and you're the reason so many ordinary evenings turned into stories people still tell.",
+      "traits": [
+        "bold",
+        "sociable",
+        "spirited"
+      ],
+      "image": null
+    },
+    {
+      "id": "space-age",
+      "name": "The Space Age",
+      "emoji": "🚀",
+      "color": "#2a5f8f",
+      "tagline": "Eyes on the stars and a countdown already running.",
+      "description": "You're a born futurist. New gadgets, big plans and wild what-ifs light you up, and you'd rather build tomorrow than polish yesterday. You'd have been glued to the screen during the first moon landing, and honestly you'd have volunteered to go.",
+      "traits": [
+        "visionary",
+        "optimistic",
+        "adventurous"
+      ],
+      "image": null
+    }
+  ],
+  "questions": [
+    {
+      "text": "Your afternoon suddenly opens up. You…",
+      "answers": [
+        {
+          "text": "Go for a long walk and think",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "Pick up a paintbrush",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Write someone a very long message",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "Sit at a café and people-watch",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "Text everyone to meet up tonight",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "Tinker with a new gadget",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a light.",
+      "answers": [
+        {
+          "text": "Sunlight",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "Firelight",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Candlelight",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "Gaslight",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "Neon",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "Moonlight",
+          "scores": {
+            "space-age": 2,
+            "belle-epoque": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "You're hosting friends. What's the plan?",
+      "answers": [
+        {
+          "text": "An open-air play",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "A make-something workshop",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "A quiz night",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "A garden picnic",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "A dance party",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "A sci-fi movie marathon",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick something for your wall.",
+      "answers": [
+        {
+          "text": "A carved stone tile",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "An anatomy sketch",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "An old map",
+          "scores": {
+            "enlightenment": 2,
+            "renaissance": 1
+          }
+        },
+        {
+          "text": "A flower-and-vine print",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "A gold geometric print",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "A framed mission patch",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "You disagree with someone. You…",
+      "answers": [
+        {
+          "text": "Ask questions until they see the gap",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "Sketch it out to explain",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Lay out your reasoning point by point",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "Let it go; life's too short",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "Win them over with charm",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "Propose a whole new approach",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a way to travel.",
+      "answers": [
+        {
+          "text": "On foot",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "Sailing ship",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Horse-drawn carriage",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "Bicycle",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "Open-top car",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "Rocket",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Your dream workspace is…",
+      "answers": [
+        {
+          "text": "A sunny courtyard",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "A cluttered studio",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "A library with rolling ladders",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "A glasshouse full of plants",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "A buzzing hotel lobby",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "A gleaming white lab",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Which compliment would make your week?",
+      "answers": [
+        {
+          "text": "\"You're so wise.\"",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "\"Is there anything you can't do?\"",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "\"You're so quick-witted.\"",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "\"You're so elegant.\"",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "\"You're so much fun.\"",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "\"You're ahead of your time.\"",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a motto.",
+      "answers": [
+        {
+          "text": "Know yourself",
+          "scores": {
+            "classical": 2
+          }
+        },
+        {
+          "text": "Try everything",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Dare to know",
+          "scores": {
+            "enlightenment": 2
+          }
+        },
+        {
+          "text": "Stop and smell the roses",
+          "scores": {
+            "belle-epoque": 2
+          }
+        },
+        {
+          "text": "Live a little",
+          "scores": {
+            "roaring-twenties": 2
+          }
+        },
+        {
+          "text": "Onwards and upwards",
+          "scores": {
+            "space-age": 2
+          }
+        }
+      ]
+    }
+  ]
+}

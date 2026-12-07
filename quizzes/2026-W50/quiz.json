@@ -1,0 +1,408 @@
+{
+  "week": "2026-W50",
+  "title": "Which historical period suits you?",
+  "topic": "Which historical period suits you the most",
+  "category": "aesthetics",
+  "emoji": "⏳",
+  "intro": "Eight questions, one time machine. Tell us how you spend your evenings, what you'd bring home and how you'd find your way in a strange town, and we'll find the era where you'd fit right in.",
+  "start_label": "Set the dial",
+  "result_label": "You belong in",
+  "scoring": "blend",
+  "theme": {
+    "bg": "#f3ead8",
+    "fg": "#2e2418",
+    "card": "#fbf6ec",
+    "accent": "#7b2d26",
+    "accent_fg": "#ffffff"
+  },
+  "outcomes": [
+    {
+      "id": "athens",
+      "name": "Classical Athens",
+      "emoji": "🏛️",
+      "color": "#1f5a8a",
+      "tagline": "Sunlight, marble and an argument that has been going on since lunch.",
+      "description": "You love an idea you can turn over and poke at. Give you a shady colonnade, a few friends and a question with no easy answer, and the afternoon is gone. You'd have fitted in among the philosophers, playwrights and endlessly curious people who made thinking out loud a public sport.",
+      "traits": [
+        "inquisitive",
+        "persuasive",
+        "open-minded"
+      ]
+    },
+    {
+      "id": "tang",
+      "name": "Tang Dynasty China",
+      "emoji": "🏮",
+      "color": "#a3262a",
+      "tagline": "Silk Road travellers, a crowded night market and a poem for every full moon.",
+      "description": "You have a gift for making ordinary moments feel graceful. Chang'an, one of the busiest and most cosmopolitan cities of its day, would suit you: travellers from across the Silk Road, music in the streets, and a golden age of poetry where a well-turned line could make your name.",
+      "traits": [
+        "refined",
+        "worldly",
+        "lyrical"
+      ]
+    },
+    {
+      "id": "viking",
+      "name": "The Viking Age",
+      "emoji": "⛵",
+      "color": "#2f5a4e",
+      "tagline": "Salt air, a sail on the horizon and a story worth telling at the feast.",
+      "description": "You'd rather see the horizon for yourself than hear about it. Bold, practical and happiest on the move, you'd have been right at home among the sailors, traders and storytellers who crossed cold seas to see what was out there, then came home with tales to fill a long winter.",
+      "traits": [
+        "adventurous",
+        "resourceful",
+        "fearless"
+      ]
+    },
+    {
+      "id": "renaissance",
+      "name": "The Italian Renaissance",
+      "emoji": "🎨",
+      "color": "#8a4f10",
+      "tagline": "Paint on your sleeves and nine projects on the go.",
+      "description": "You can't do just one thing. Florence in the 1400s, when artists were also engineers and a single workshop might turn out paintings, sculpture and designs for machines, would feel like home. You learn by making, you notice everything, and your notebooks are a glorious mess.",
+      "traits": [
+        "creative",
+        "versatile",
+        "observant"
+      ]
+    },
+    {
+      "id": "regency",
+      "name": "Regency England",
+      "emoji": "🎩",
+      "color": "#55468a",
+      "tagline": "A full dance card, a sharp wit and a very long letter.",
+      "description": "You are a master of the well-timed remark and the perfectly composed note. You'd thrive among the country houses and candlelit ballrooms of the early 1800s, where a single conversation could change everything and a turn about the garden counted as an evening's excitement.",
+      "traits": [
+        "witty",
+        "romantic",
+        "perceptive"
+      ]
+    },
+    {
+      "id": "belle-epoque",
+      "name": "Belle Époque Paris",
+      "emoji": "🎭",
+      "color": "#8a2c66",
+      "tagline": "Gaslight, café tables and a show that runs past midnight.",
+      "description": "You love the new, the bright and the slightly outrageous. Paris around 1900, with its world's fairs, painted posters, electric lights and crowded cafés, was made for someone like you: always out, always talking, and always first to know about the next big thing.",
+      "traits": [
+        "vivacious",
+        "stylish",
+        "sociable"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "text": "Pick a way to spend the evening.",
+      "answers": [
+        {
+          "text": "A debate that lasts till dawn",
+          "scores": {
+            "athens": 2
+          }
+        },
+        {
+          "text": "A lantern-lit poetry reading",
+          "scores": {
+            "tang": 2
+          }
+        },
+        {
+          "text": "A feast in a long hall",
+          "scores": {
+            "viking": 2
+          }
+        },
+        {
+          "text": "A night in an artist's workshop",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "A candlelit ball",
+          "scores": {
+            "regency": 2
+          }
+        },
+        {
+          "text": "A late night at a cabaret",
+          "scores": {
+            "belle-epoque": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Which view would you like from your window?",
+      "answers": [
+        {
+          "text": "A sunny marble square",
+          "scores": {
+            "athens": 2
+          }
+        },
+        {
+          "text": "A courtyard of plum blossoms",
+          "scores": {
+            "tang": 2
+          }
+        },
+        {
+          "text": "A misty fjord",
+          "scores": {
+            "viking": 2
+          }
+        },
+        {
+          "text": "Terracotta rooftops",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "A rolling green estate",
+          "scores": {
+            "regency": 2
+          }
+        },
+        {
+          "text": "A gaslit boulevard",
+          "scores": {
+            "belle-epoque": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Your friends can't agree on weekend plans. You…",
+      "answers": [
+        {
+          "text": "Argue it out until the best idea wins",
+          "scores": {
+            "athens": 2
+          }
+        },
+        {
+          "text": "Host everyone at yours instead",
+          "scores": {
+            "tang": 2
+          }
+        },
+        {
+          "text": "Pick the boldest plan and lead the way",
+          "scores": {
+            "viking": 2
+          }
+        },
+        {
+          "text": "Invent a plan that combines them all",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Work out who really wants what",
+          "scores": {
+            "regency": 2
+          }
+        },
+        {
+          "text": "Suggest the newest place in town",
+          "scores": {
+            "belle-epoque": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "How do you like to learn something new?",
+      "answers": [
+        {
+          "text": "Asking questions until it clicks",
+          "scores": {
+            "athens": 2
+          }
+        },
+        {
+          "text": "Swapping tips with people from far away",
+          "scores": {
+            "tang": 2
+          }
+        },
+        {
+          "text": "Jumping in and getting it wrong",
+          "scores": {
+            "viking": 2
+          }
+        },
+        {
+          "text": "Watching an expert at work",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Reading in a quiet library",
+          "scores": {
+            "regency": 2
+          }
+        },
+        {
+          "text": "Seeing it at a big exhibition",
+          "scores": {
+            "belle-epoque": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a souvenir to bring home.",
+      "answers": [
+        {
+          "text": "A painted clay vase",
+          "scores": {
+            "athens": 2
+          }
+        },
+        {
+          "text": "A glazed pottery horse",
+          "scores": {
+            "tang": 2
+          }
+        },
+        {
+          "text": "A silver arm ring",
+          "scores": {
+            "viking": 2
+          }
+        },
+        {
+          "text": "A pocket sketchbook",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "A lace handkerchief",
+          "scores": {
+            "regency": 2
+          }
+        },
+        {
+          "text": "A theatre poster",
+          "scores": {
+            "belle-epoque": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "You're lost in a town you've never visited. You…",
+      "answers": [
+        {
+          "text": "Strike up a chat with a local",
+          "scores": {
+            "athens": 2
+          }
+        },
+        {
+          "text": "Head for the market where travellers gather",
+          "scores": {
+            "tang": 2
+          }
+        },
+        {
+          "text": "Pick a direction and keep walking",
+          "scores": {
+            "viking": 2
+          }
+        },
+        {
+          "text": "Sketch your own map as you go",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "Call on the one person you know there",
+          "scores": {
+            "regency": 2
+          }
+        },
+        {
+          "text": "Head for the liveliest café",
+          "scores": {
+            "belle-epoque": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "What would you most like to be remembered for?",
+      "answers": [
+        {
+          "text": "A great idea",
+          "scores": {
+            "athens": 2
+          }
+        },
+        {
+          "text": "A famous poem",
+          "scores": {
+            "tang": 2
+          }
+        },
+        {
+          "text": "A daring voyage",
+          "scores": {
+            "viking": 2
+          }
+        },
+        {
+          "text": "A clever invention",
+          "scores": {
+            "renaissance": 2
+          }
+        },
+        {
+          "text": "A legendary love story",
+          "scores": {
+            "regency": 2
+          }
+        },
+        {
+          "text": "A brand-new fashion",
+          "scores": {
+            "belle-epoque": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "A big crowd or a few close friends?",
+      "answers": [
+        {
+          "text": "A big crowd",
+          "scores": {
+            "athens": 1,
+            "tang": 1,
+            "viking": 1,
+            "belle-epoque": 1
+          }
+        },
+        {
+          "text": "A few close friends",
+          "scores": {
+            "regency": 1,
+            "renaissance": 1
+          }
+        }
+      ]
+    }
+  ]
+}

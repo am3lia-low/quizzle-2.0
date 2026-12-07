@@ -58,7 +58,10 @@ body.quiz-page {
   outline: 1px solid var(--gilt);
   outline-offset: 5px;
   box-shadow: 0 14px 34px -16px rgba(42,32,24,.45);
+  padding: 28px 20px 32px;
+  margin: 8px 6px 24px;
 }
+.screen.intro .btn.btn-primary { max-width: 100%; }
 .result-card {
   border-color: var(--outcome-color, var(--gilt));
   outline-color: var(--gilt);

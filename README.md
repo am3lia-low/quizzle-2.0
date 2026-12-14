@@ -30,7 +30,7 @@ A quiz `<id>` is its ISO week, e.g. `2026-W42`. Extra quizzes in the same week g
 | `topics.json` | Upcoming topics; each quiz PR removes the one it used | Agent removes one; you refill it |
 | `engine/` | Quiz engine (`engine.js`), page shell, main page template | You |
 | `scripts/` | Checks, simulation, build, playtest, scope guard | You |
-| `.github/workflows/` | Deploy on merge, preview on PR | You |
+| `.github/workflows/` | Deploy on merge, preview on PR (no `pull_request_target`; see below) | You |
 | `.claude/skills/weekly-quiz/` | The agent's playbook | You |
 | `docs/example-quiz/` | Reference quiz (format example, used for testing) | You |
 
@@ -63,6 +63,15 @@ rm -rf quizzes/2026-W41 .work       # clean up
 1. Merge this into `main`.
 2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. Create the weekly Routine in Claude Code (prompt: `Run the weekly-quiz skill.`), with email notifications on.
+
+## How previews deploy (no `pull_request_target`)
+
+GitHub restricts `pull_request_target`, so no workflow here uses it, and `deploy.yml` fails if one ever does.
+Instead, `preview.yml` runs on plain `pull_request`. It deploys nothing; it only starts `deploy.yml` on `main`
+(`workflow_dispatch`). That run builds the site from `main` plus a preview of every open quiz PR, and because it
+runs on `main`, GitHub Pages accepts it. To rebuild previews by hand: **Actions → Deploy site → Run workflow**, with **Use workflow from: main** (any other branch is refused by GitHub Pages).
+For any new workflow that needs to deploy or write, follow the same pattern: a `pull_request` workflow that
+dispatches a workflow on `main`.
 
 ## Re-running a week
 

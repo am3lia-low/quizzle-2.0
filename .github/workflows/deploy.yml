@@ -1,10 +1,17 @@
-# Publish the site to GitHub Pages whenever main changes (e.g. a quiz PR is merged).
+# Publish the site to GitHub Pages whenever main changes (e.g. a quiz PR is merged),
+# and rebuild the quiz PR previews when preview.yml asks (workflow_dispatch with preview_pr).
+# Always runs main's code, so no workflow here needs pull_request_target.
 name: Deploy site
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      preview_pr:
+        description: "PR number to show at /preview/ (optional; default: newest quiz PR)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -20,7 +27,21 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Must run from main
+        # GitHub Pages only accepts deployments from main, so a run from any other branch would
+        # build fine and then be rejected at the deploy step.
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo "::error::Run this workflow from main (Run workflow -> Use workflow from: main), not $GITHUB_REF_NAME. It previews every open quiz PR anyway."
+          exit 1
       - uses: actions/checkout@v4
+      - name: No workflow may use pull_request_target
+        run: |
+          # Matches the trigger in any form: "pull_request_target:", "- pull_request_target", "on: [.., pull_request_target]".
+          if grep -rnE '^\s*(-\s*)?pull_request_target\b|^\s*on:.*pull_request_target' .github/workflows/; then
+            echo "::error::pull_request_target is restricted on this repo; use pull_request + workflow_dispatch instead (see README)."
+            exit 1
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -31,7 +52,10 @@ jobs:
         # take down the preview of another one still waiting for review.
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash scripts/build_pr_previews.sh _site
+          PREVIEW_PR: ${{ inputs.preview_pr }}
+        run: |
+          if ! [[ "${PREVIEW_PR:-}" =~ ^[0-9]*$ ]]; then echo "bad preview_pr: $PREVIEW_PR"; exit 1; fi
+          bash scripts/build_pr_previews.sh _site ${PREVIEW_PR:+"$PREVIEW_PR"}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

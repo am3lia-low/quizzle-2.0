@@ -16,6 +16,7 @@
   }
 }
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; } /* .card sets display: flex, which would otherwise override hidden */
 body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
 .site-title { margin: 0; font-size: clamp(28px, 6vw, 40px); line-height: 1.1; }

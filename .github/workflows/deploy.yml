@@ -27,6 +27,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Must run from main
+        # GitHub Pages only accepts deployments from main, so a run from any other branch would
+        # build fine and then be rejected at the deploy step.
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo "::error::Run this workflow from main (Run workflow -> Use workflow from: main), not $GITHUB_REF_NAME. It previews every open quiz PR anyway."
+          exit 1
       - uses: actions/checkout@v4
       - name: No workflow may use pull_request_target
         run: |

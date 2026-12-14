@@ -1,0 +1,448 @@
+{
+  "week": "2026-W51",
+  "title": "Which bread are you?",
+  "topic": "Which bread are you",
+  "category": "food",
+  "emoji": "🍞",
+  "intro": "Nine questions about films, flat-pack furniture and the way you handle a deadline. We'll pull the loaf that matches your personality fresh out of the oven.",
+  "start_label": "Bake my result",
+  "result_label": "Your bread is",
+  "scoring": "winner",
+  "theme": {
+    "bg": "#f3e6d2",
+    "fg": "#33200f",
+    "card": "#fffaf1",
+    "accent": "#9a4416",
+    "accent_fg": "#ffffff"
+  },
+  "outcomes": [
+    {
+      "id": "sourdough",
+      "name": "Sourdough",
+      "emoji": "🫙",
+      "color": "#5c4a3a",
+      "tagline": "Slow to start, impossible to rush, worth every minute.",
+      "description": "You do things properly or not at all. Friends come to you for advice because you actually think before you answer, and your best ideas have usually been quietly fermenting for weeks. You have a starter, a system, or both, and you look after it devotedly.",
+      "traits": [
+        "patient",
+        "thoughtful",
+        "deep"
+      ],
+      "image": null
+    },
+    {
+      "id": "croissant",
+      "name": "Croissant",
+      "emoji": "🥐",
+      "color": "#a85a14",
+      "tagline": "Layered, polished and quietly a little dramatic.",
+      "description": "There's more to you than first appears: fold after fold of taste, opinions and well-chosen details. You like things done beautifully, you notice when they aren't, and you can turn an ordinary Tuesday into an occasion just by showing up.",
+      "traits": [
+        "refined",
+        "detailed",
+        "stylish"
+      ],
+      "image": null
+    },
+    {
+      "id": "baguette",
+      "name": "Baguette",
+      "emoji": "🥖",
+      "color": "#8b2f1f",
+      "tagline": "Crisp, quick and refreshingly to the point.",
+      "description": "You're brisk, reliable and refreshingly direct. You get things done early, keep plans simple and never overstay your welcome. People trust you because you say what you mean, and they enjoy you because you're sharper and funnier than you let on.",
+      "traits": [
+        "decisive",
+        "dependable",
+        "direct"
+      ],
+      "image": null
+    },
+    {
+      "id": "brioche",
+      "name": "Brioche",
+      "emoji": "🧈",
+      "color": "#8a6410",
+      "tagline": "Soft, generous and the reason everyone feels at home.",
+      "description": "You're the warm centre of your group: the one who remembers how everyone takes their tea, notices when someone's quiet, and always has room for one more on the sofa. Comfort is your love language, and people leave your company feeling better than they arrived.",
+      "traits": [
+        "warm",
+        "generous",
+        "comforting"
+      ],
+      "image": null
+    },
+    {
+      "id": "focaccia",
+      "name": "Focaccia",
+      "emoji": "🌿",
+      "color": "#4f6b2a",
+      "tagline": "Improvised, abundant and made to be shared.",
+      "description": "You never quite follow the recipe and it always works out. You love a full table, a loose plan and whatever's in season. Creative without being precious about it, you turn leftovers into feasts and strangers into regulars.",
+      "traits": [
+        "creative",
+        "easygoing",
+        "hospitable"
+      ],
+      "image": null
+    },
+    {
+      "id": "pretzel",
+      "name": "Pretzel",
+      "emoji": "🥨",
+      "color": "#2f4f6b",
+      "tagline": "Twisty, quick-witted and never boring.",
+      "description": "You take the scenic route through everything, and somehow it's always more fun that way. You're quick with a joke, game for anything and impossible to predict. Life with you around has a lot more plot twists, and nobody's complaining.",
+      "traits": [
+        "playful",
+        "spontaneous",
+        "witty"
+      ],
+      "image": null
+    }
+  ],
+  "questions": [
+    {
+      "text": "You find some forgotten cash in an old coat. You…",
+      "answers": [
+        {
+          "text": "Put it towards a long-term project",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "Buy yourself something beautiful",
+          "scores": {
+            "croissant": 2
+          }
+        },
+        {
+          "text": "Buy something you actually need",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Buy snacks for your friends",
+          "scores": {
+            "brioche": 2
+          }
+        },
+        {
+          "text": "Buy whatever looks fresh at the market",
+          "scores": {
+            "focaccia": 2
+          }
+        },
+        {
+          "text": "Buy the strangest thing you can find",
+          "scores": {
+            "pretzel": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a city to wake up in.",
+      "answers": [
+        {
+          "text": "Kyoto",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "Vienna",
+          "scores": {
+            "croissant": 2
+          }
+        },
+        {
+          "text": "New York",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Copenhagen",
+          "scores": {
+            "brioche": 2
+          }
+        },
+        {
+          "text": "Lisbon",
+          "scores": {
+            "focaccia": 2
+          }
+        },
+        {
+          "text": "Rio de Janeiro",
+          "scores": {
+            "pretzel": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "A friend texts: \"Big news. Call me.\" You…",
+      "answers": [
+        {
+          "text": "Call back instantly",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Send twelve wild guesses first",
+          "scores": {
+            "pretzel": 2
+          }
+        },
+        {
+          "text": "Wait until you can really listen",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "Ask if they're okay first",
+          "scores": {
+            "brioche": 2
+          }
+        },
+        {
+          "text": "Insist on hearing it over dinner",
+          "scores": {
+            "focaccia": 2,
+            "croissant": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "Flat-pack furniture arrives. The instructions get…",
+      "answers": [
+        {
+          "text": "Read cover to cover",
+          "scores": {
+            "sourdough": 2,
+            "croissant": 1
+          }
+        },
+        {
+          "text": "Skimmed once",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Ignored completely",
+          "scores": {
+            "focaccia": 2,
+            "pretzel": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a mug.",
+      "answers": [
+        {
+          "text": "A speckled handmade mug",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "A bone china mug",
+          "scores": {
+            "croissant": 2
+          }
+        },
+        {
+          "text": "A plain enamel mug",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "A huge chunky mug",
+          "scores": {
+            "brioche": 2
+          }
+        },
+        {
+          "text": "A flea-market mug",
+          "scores": {
+            "focaccia": 2
+          }
+        },
+        {
+          "text": "A mug shaped like a frog",
+          "scores": {
+            "pretzel": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Your friends are making a short film. Your job is…",
+      "answers": [
+        {
+          "text": "Writing the script",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "Designing the costumes",
+          "scores": {
+            "croissant": 2
+          }
+        },
+        {
+          "text": "Running the schedule",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Looking after the cast",
+          "scores": {
+            "brioche": 2
+          }
+        },
+        {
+          "text": "Finding the locations",
+          "scores": {
+            "focaccia": 2
+          }
+        },
+        {
+          "text": "Playing the villain",
+          "scores": {
+            "pretzel": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "When do you usually finish things?",
+      "answers": [
+        {
+          "text": "A week early",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Exactly on time",
+          "scores": {
+            "croissant": 2
+          }
+        },
+        {
+          "text": "When they're ready",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "The night before",
+          "scores": {
+            "pretzel": 2
+          }
+        },
+        {
+          "text": "Whenever inspiration strikes",
+          "scores": {
+            "focaccia": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick an instrument to learn.",
+      "answers": [
+        {
+          "text": "Cello",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "Harp",
+          "scores": {
+            "croissant": 2
+          }
+        },
+        {
+          "text": "Drums",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Ukulele",
+          "scores": {
+            "brioche": 2
+          }
+        },
+        {
+          "text": "Guitar",
+          "scores": {
+            "focaccia": 2
+          }
+        },
+        {
+          "text": "Accordion",
+          "scores": {
+            "pretzel": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "What do friends borrow from you most?",
+      "answers": [
+        {
+          "text": "Books",
+          "scores": {
+            "sourdough": 2
+          }
+        },
+        {
+          "text": "Clothes",
+          "scores": {
+            "croissant": 2
+          }
+        },
+        {
+          "text": "Umbrellas",
+          "scores": {
+            "baguette": 2
+          }
+        },
+        {
+          "text": "Blankets",
+          "scores": {
+            "brioche": 2
+          }
+        },
+        {
+          "text": "Serving dishes",
+          "scores": {
+            "focaccia": 2
+          }
+        },
+        {
+          "text": "Board games",
+          "scores": {
+            "pretzel": 2
+          }
+        }
+      ]
+    }
+  ]
+}

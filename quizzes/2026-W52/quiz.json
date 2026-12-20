@@ -1,0 +1,490 @@
+{
+  "week": "2026-W52",
+  "title": "Which kind of island are you?",
+  "topic": "Which kind of island are you",
+  "category": "travel",
+  "emoji": "🏝️",
+  "intro": "Ten questions about parties, skies, homes and what you'd pack for a long voyage. We'll chart the island that matches your personality.",
+  "start_label": "Set sail",
+  "result_label": "Your island is",
+  "scoring": "winner",
+  "theme": {
+    "bg": "#fbf3e2",
+    "fg": "#0f3440",
+    "card": "#ffffff",
+    "accent": "#0b6f78",
+    "accent_fg": "#ffffff"
+  },
+  "outcomes": [
+    {
+      "id": "atoll",
+      "name": "Tropical Atoll",
+      "emoji": "🏝️",
+      "color": "#0b7a75",
+      "tagline": "Sunny, unhurried, and somehow everyone's favourite place to be.",
+      "description": "You make life look easy, and you make other people feel easy too. You're warm, generous with your time and very good at turning an ordinary afternoon into a small holiday. Plans can wait; the good company and the sunshine are happening right now.",
+      "traits": [
+        "laid-back",
+        "warm",
+        "generous"
+      ],
+      "image": null
+    },
+    {
+      "id": "volcanic",
+      "name": "Volcanic Island",
+      "emoji": "🌋",
+      "color": "#b23a1e",
+      "tagline": "Bold, fiery and impossible to ignore (in the best way).",
+      "description": "You arrived with a bang and you've been shaping the landscape ever since. You feel things fully, say what you mean and pour enormous energy into whatever you love. People remember meeting you, and the ground you've walked on tends to grow something new.",
+      "traits": [
+        "passionate",
+        "bold",
+        "dynamic"
+      ],
+      "image": null
+    },
+    {
+      "id": "misty-isle",
+      "name": "Misty Northern Isle",
+      "emoji": "🌫️",
+      "color": "#4a5d73",
+      "tagline": "Quiet, deep and full of stories you share with the right people.",
+      "description": "You're windswept, thoughtful and much richer than you first appear. You notice the small things others miss: a change in the light, a shift in someone's mood. You recharge in solitude and you're loyal to the few people who make the journey out to really know you.",
+      "traits": [
+        "thoughtful",
+        "perceptive",
+        "loyal"
+      ],
+      "image": null
+    },
+    {
+      "id": "archipelago",
+      "name": "Archipelago",
+      "emoji": "🗺️",
+      "color": "#7a4fa3",
+      "tagline": "Many sides, many friends, and always a new place to explore.",
+      "description": "Why be one thing when you could be fifty? You're curious, sociable and happiest connecting people and ideas that wouldn't otherwise meet. Every corner of your life has a different flavour, and somehow you manage to keep them all in touch with each other.",
+      "traits": [
+        "curious",
+        "connected",
+        "versatile"
+      ],
+      "image": null
+    },
+    {
+      "id": "tidal",
+      "name": "Tidal Island",
+      "emoji": "🌊",
+      "color": "#1f5fa8",
+      "tagline": "Cut off one moment, close at hand the next.",
+      "description": "You keep a little mystery about you, and people love you for it. You choose carefully when to open up and when to retreat, and you're perfectly comfortable with both. Catch you at the right moment and you'll share something nobody else gets to see.",
+      "traits": [
+        "mysterious",
+        "selective",
+        "intriguing"
+      ],
+      "image": null
+    },
+    {
+      "id": "castaway",
+      "name": "Desert Island",
+      "emoji": "🥥",
+      "color": "#8a6416",
+      "tagline": "Resourceful, self-reliant and quietly unshakeable.",
+      "description": "Drop you anywhere with almost nothing and you'll have a shelter, a fire and a plan by sundown. You're practical, calm in a crisis and genuinely happy in your own company. Friends call you when things go wrong because you always seem to know what to do next.",
+      "traits": [
+        "resourceful",
+        "independent",
+        "calm"
+      ],
+      "image": null
+    }
+  ],
+  "questions": [
+    {
+      "text": "Your phone buzzes with a last-minute party invite. You…",
+      "answers": [
+        {
+          "text": "Put your shoes on immediately",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "Check who else is going first",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "Turn up late and make an entrance",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "Say maybe and decide on the night",
+          "scores": {
+            "tidal": 2
+          }
+        },
+        {
+          "text": "Stay in with a book and a blanket",
+          "scores": {
+            "misty-isle": 2,
+            "castaway": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "Which sky would you paint?",
+      "answers": [
+        {
+          "text": "Cloudless blue",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "Lightning over the hills",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "Low grey cloud",
+          "scores": {
+            "misty-isle": 2
+          }
+        },
+        {
+          "text": "Clear and starry",
+          "scores": {
+            "castaway": 2
+          }
+        },
+        {
+          "text": "Patchy cloud and sunbeams",
+          "scores": {
+            "archipelago": 1,
+            "tidal": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a weekend course to sign up for.",
+      "answers": [
+        {
+          "text": "Surfing",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "Public speaking",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "Poetry writing",
+          "scores": {
+            "misty-isle": 2
+          }
+        },
+        {
+          "text": "Star navigation",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "Close-up magic",
+          "scores": {
+            "tidal": 2
+          }
+        },
+        {
+          "text": "Bushcraft",
+          "scores": {
+            "castaway": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "A friend asks you to plan their birthday. You…",
+      "answers": [
+        {
+          "text": "Throw a huge party",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "Book a long, lazy lunch outdoors",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "Plan a weekend hopping between three towns",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "Organise a mystery day out",
+          "scores": {
+            "tidal": 2
+          }
+        },
+        {
+          "text": "Take them somewhere wild and remote",
+          "scores": {
+            "castaway": 2
+          }
+        },
+        {
+          "text": "Cook dinner for just the two of you",
+          "scores": {
+            "misty-isle": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "You can bring one thing on a long voyage. You pack…",
+      "answers": [
+        {
+          "text": "A pocketknife",
+          "scores": {
+            "castaway": 2
+          }
+        },
+        {
+          "text": "A notebook",
+          "scores": {
+            "misty-isle": 2
+          }
+        },
+        {
+          "text": "A speaker",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "A map",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "A disguise",
+          "scores": {
+            "tidal": 2
+          }
+        },
+        {
+          "text": "Fireworks",
+          "scores": {
+            "volcanic": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Someone disagrees with you in a group chat. You…",
+      "answers": [
+        {
+          "text": "Fire back straight away",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "Reply with a joke",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "Think it over for a day",
+          "scores": {
+            "misty-isle": 2,
+            "castaway": 1
+          }
+        },
+        {
+          "text": "Ask everyone else what they think",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "Leave them on read",
+          "scores": {
+            "tidal": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a home.",
+      "answers": [
+        {
+          "text": "A breezy house with a big veranda",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "A penthouse with a rooftop terrace",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "A stone cottage on a cliff",
+          "scores": {
+            "misty-isle": 2
+          }
+        },
+        {
+          "text": "A loft above a busy market",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "A flat up an unmarked staircase",
+          "scores": {
+            "tidal": 2
+          }
+        },
+        {
+          "text": "A cabin you built yourself",
+          "scores": {
+            "castaway": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Your ideal pace of life is…",
+      "answers": [
+        {
+          "text": "Slow and easy",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "Fast and full-throttle",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "Quiet and steady",
+          "scores": {
+            "misty-isle": 1,
+            "castaway": 1
+          }
+        },
+        {
+          "text": "Busy and sociable",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "Bursts of action, then long lulls",
+          "scores": {
+            "tidal": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "What would you love to hear someone say about you?",
+      "answers": [
+        {
+          "text": "You're so easy to be around",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "You're unforgettable",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "You notice everything",
+          "scores": {
+            "misty-isle": 2
+          }
+        },
+        {
+          "text": "You know everyone",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "You're worth the wait",
+          "scores": {
+            "tidal": 2
+          }
+        },
+        {
+          "text": "You can handle anything",
+          "scores": {
+            "castaway": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Your boat's engine dies far from shore. You…",
+      "answers": [
+        {
+          "text": "Fix it with whatever's on board",
+          "scores": {
+            "castaway": 2
+          }
+        },
+        {
+          "text": "Flag down a passing boat",
+          "scores": {
+            "archipelago": 2
+          }
+        },
+        {
+          "text": "Start rowing as hard as you can",
+          "scores": {
+            "volcanic": 2
+          }
+        },
+        {
+          "text": "Work on your tan while you wait",
+          "scores": {
+            "atoll": 2
+          }
+        },
+        {
+          "text": "Watch the horizon in silence",
+          "scores": {
+            "misty-isle": 2
+          }
+        }
+      ]
+    }
+  ]
+}

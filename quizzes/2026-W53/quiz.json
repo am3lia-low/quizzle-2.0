@@ -1,0 +1,349 @@
+{
+  "week": "2026-W53",
+  "title": "Which learning style are you?",
+  "topic": "Which learning style are you",
+  "category": "psychology",
+  "emoji": "📒",
+  "intro": "Eight questions about new phones, museum trips and what your brain gets up to at 11pm. Not a lab test, just a fun look at how you like to pick things up, and the mix that makes it yours.",
+  "start_label": "Open the notebook",
+  "result_label": "You learn like",
+  "scoring": "blend",
+  "theme": {
+    "bg": "#e9eff6",
+    "fg": "#1f2a44",
+    "card": "#fffdf5",
+    "accent": "#2c4fb8",
+    "accent_fg": "#ffffff"
+  },
+  "outcomes": [
+    {
+      "id": "tinkerer",
+      "name": "The Tinkerer",
+      "emoji": "🔧",
+      "color": "#b4541a",
+      "tagline": "Hands first, manual later (maybe never).",
+      "description": "You understand things by poking at them. Give you a gadget, a recipe or a stubborn bike chain and you'll have it figured out by the time everyone else has finished reading page one. You'd rather take something apart than read about it, and you usually get it back together with only one screw left over.",
+      "traits": [
+        "hands-on",
+        "resourceful",
+        "fearless"
+      ]
+    },
+    {
+      "id": "sketcher",
+      "name": "The Sketcher",
+      "emoji": "✏️",
+      "color": "#7a3fb0",
+      "tagline": "If you can picture it, you've got it.",
+      "description": "Your brain runs on diagrams, colours and little arrows in the margin. You remember where on the page something was, you turn messy plans into neat maps, and you can explain almost anything with a quick doodle on the back of a receipt.",
+      "traits": [
+        "observant",
+        "imaginative",
+        "detail-spotting"
+      ]
+    },
+    {
+      "id": "talker",
+      "name": "The Talker",
+      "emoji": "💬",
+      "color": "#1d7a6b",
+      "tagline": "You don't really know it until you've said it out loud.",
+      "description": "Ideas click for you in conversation. You learn by asking questions, swapping stories and explaining things to whoever will listen (including the cat). Study groups were made for you, and your friends secretly rely on your excellent summaries.",
+      "traits": [
+        "sociable",
+        "articulate",
+        "expressive"
+      ]
+    },
+    {
+      "id": "note-taker",
+      "name": "The Note-Taker",
+      "emoji": "📓",
+      "color": "#2c4fb8",
+      "tagline": "Lists, headings and a pen that never runs out.",
+      "description": "You learn by reading carefully and writing it down in your own words. Your notes are tidy, your lists have sub-lists, and you're the person everyone borrows from before a big day. Structure isn't boring to you: it's what makes things stick.",
+      "traits": [
+        "organised",
+        "thorough",
+        "reliable"
+      ]
+    },
+    {
+      "id": "rabbit-holer",
+      "name": "The Rabbit-Holer",
+      "emoji": "🐇",
+      "color": "#b0336a",
+      "tagline": "You came for one fact and left with forty.",
+      "description": "Curiosity is your study method. One question leads to another, and three hours later you know a surprising amount about lighthouses, medieval bread and how octopuses think. You connect ideas nobody else would, and you make every topic more interesting.",
+      "traits": [
+        "curious",
+        "wide-ranging",
+        "big-picture"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "text": "You get a new phone. How do you learn your way around it?",
+      "answers": [
+        {
+          "text": "Tap everything and see what happens",
+          "scores": {
+            "tinkerer": 2
+          }
+        },
+        {
+          "text": "Watch a video walkthrough",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "Read the online guide",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "Ask a friend to show me",
+          "scores": {
+            "talker": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a museum exhibit.",
+      "answers": [
+        {
+          "text": "A hands-on science gallery",
+          "scores": {
+            "tinkerer": 2
+          }
+        },
+        {
+          "text": "A room of giant antique maps",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "A hall of oral-history recordings",
+          "scores": {
+            "talker": 2
+          }
+        },
+        {
+          "text": "A wall of handwritten letters",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "A cabinet of curiosities",
+          "scores": {
+            "rabbit-holer": 3
+          }
+        }
+      ]
+    },
+    {
+      "text": "A friend asks how to get to your place. You…",
+      "answers": [
+        {
+          "text": "Draw them a little map",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "Text numbered step-by-step directions",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "Talk them through it on the phone",
+          "scores": {
+            "talker": 2
+          }
+        },
+        {
+          "text": "Walk the route with them once",
+          "scores": {
+            "tinkerer": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick a stationery item.",
+      "answers": [
+        {
+          "text": "Highlighters in five colours",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "A fresh lined notebook",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "A roll of masking tape",
+          "scores": {
+            "tinkerer": 2
+          }
+        },
+        {
+          "text": "A big cork pin board",
+          "scores": {
+            "rabbit-holer": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Group project time. Which job do you grab?",
+      "answers": [
+        {
+          "text": "Building the model",
+          "scores": {
+            "tinkerer": 2
+          }
+        },
+        {
+          "text": "Designing the slides",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "Presenting to the room",
+          "scores": {
+            "talker": 3
+          }
+        },
+        {
+          "text": "Writing the report",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "Digging up the weird facts",
+          "scores": {
+            "rabbit-holer": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "You're learning a new language. What's your secret weapon?",
+      "answers": [
+        {
+          "text": "Chats with anyone who'll chat back",
+          "scores": {
+            "talker": 2
+          }
+        },
+        {
+          "text": "Sticky labels on everything at home",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "Grammar tables and vocab lists",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "Recipes written in that language",
+          "scores": {
+            "tinkerer": 2
+          }
+        },
+        {
+          "text": "Obscure films and songs",
+          "scores": {
+            "rabbit-holer": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "It's 11pm and you can't sleep. Your brain is…",
+      "answers": [
+        {
+          "text": "replaying today's conversations",
+          "scores": {
+            "talker": 2
+          }
+        },
+        {
+          "text": "picturing tomorrow in vivid detail",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "writing tomorrow's to-do list",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "itching to go and fix something",
+          "scores": {
+            "tinkerer": 2
+          }
+        },
+        {
+          "text": "chasing one random question after another",
+          "scores": {
+            "rabbit-holer": 2
+          }
+        }
+      ]
+    },
+    {
+      "text": "Pick an ideal study spot.",
+      "answers": [
+        {
+          "text": "A workbench in the garage",
+          "scores": {
+            "tinkerer": 2
+          }
+        },
+        {
+          "text": "A buzzing café table",
+          "scores": {
+            "talker": 2
+          }
+        },
+        {
+          "text": "A silent library desk",
+          "scores": {
+            "note-taker": 2
+          }
+        },
+        {
+          "text": "A room with a whiteboard wall",
+          "scores": {
+            "sketcher": 2
+          }
+        },
+        {
+          "text": "The corner of a secondhand bookshop",
+          "scores": {
+            "rabbit-holer": 2
+          }
+        }
+      ]
+    }
+  ]
+}

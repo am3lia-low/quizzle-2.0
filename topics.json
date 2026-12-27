@@ -1,6 +1,5 @@
 [
   {"topic": "Which kind of island are you", "category": "travel", "outcomes": null, "scoring": null},
-  {"topic": "Which learning style are you", "category": "psychology", "outcomes": null, "scoring": "blend"},
   {"topic": "Which fairy-tale character are you", "category": "fictional-characters", "outcomes": null, "scoring": null},
   {"topic": "Which landmark are you", "category": "travel", "outcomes": null, "scoring": null},
   {"topic": "Which animal are you", "category": "nature", "outcomes": null, "scoring": null},
